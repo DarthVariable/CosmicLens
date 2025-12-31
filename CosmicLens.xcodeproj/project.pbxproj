@@ -6,6 +6,11 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		0976FCE02F04D102007751E6 /* Nuke in Frameworks */ = {isa = PBXBuildFile; productRef = 0976FCDF2F04D102007751E6 /* Nuke */; };
+		0976FCE22F04D102007751E6 /* NukeUI in Frameworks */ = {isa = PBXBuildFile; productRef = 0976FCE12F04D102007751E6 /* NukeUI */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXContainerItemProxy section */
 		09CFD2782F04C36A00E3E0A9 /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
@@ -52,6 +57,8 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				0976FCE02F04D102007751E6 /* Nuke in Frameworks */,
+				0976FCE22F04D102007751E6 /* NukeUI in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -112,6 +119,8 @@
 			);
 			name = CosmicLens;
 			packageProductDependencies = (
+				0976FCDF2F04D102007751E6 /* Nuke */,
+				0976FCE12F04D102007751E6 /* NukeUI */,
 			);
 			productName = CosmicLens;
 			productReference = 09CFD2682F04C36800E3E0A9 /* CosmicLens.app */;
@@ -195,6 +204,9 @@
 			);
 			mainGroup = 09CFD25F2F04C36800E3E0A9;
 			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				0976FCDE2F04D102007751E6 /* XCRemoteSwiftPackageReference "Nuke" */,
+			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = 09CFD2692F04C36800E3E0A9 /* Products */;
 			projectDirPath = "";
@@ -400,6 +412,8 @@
 				DEVELOPMENT_TEAM = AA94UC956P;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = CosmicLens;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.education";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
@@ -432,6 +446,8 @@
 				DEVELOPMENT_TEAM = AA94UC956P;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = CosmicLens;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.education";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
@@ -578,6 +594,30 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		0976FCDE2F04D102007751E6 /* XCRemoteSwiftPackageReference "Nuke" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/kean/Nuke.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 12.8.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		0976FCDF2F04D102007751E6 /* Nuke */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 0976FCDE2F04D102007751E6 /* XCRemoteSwiftPackageReference "Nuke" */;
+			productName = Nuke;
+		};
+		0976FCE12F04D102007751E6 /* NukeUI */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 0976FCDE2F04D102007751E6 /* XCRemoteSwiftPackageReference "Nuke" */;
+			productName = NukeUI;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = 09CFD2602F04C36800E3E0A9 /* Project object */;
 }
